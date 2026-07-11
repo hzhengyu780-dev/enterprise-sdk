@@ -1,0 +1,4 @@
+interface:
+  display_name: "Company Project Implementation"
+  short_description: "Implement approved Company Project tasks"
+  default_prompt: "Use $company-project-implementation to implement an approved Company Project task with tests and traceable evidence."

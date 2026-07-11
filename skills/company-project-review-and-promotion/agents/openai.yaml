@@ -1,0 +1,4 @@
+interface:
+  display_name: "Company Review and Promotion"
+  short_description: "Review projects and prepare pattern candidates"
+  default_prompt: "Use $company-project-review-and-promotion to independently review a Company Project and prepare evidence-bounded pattern candidates."

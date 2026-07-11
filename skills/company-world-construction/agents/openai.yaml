@@ -1,0 +1,4 @@
+interface:
+  display_name: "Company World Construction"
+  short_description: "Construct governed Company World slices"
+  default_prompt: "Use $company-world-construction to construct a Company World slice and gap analysis from confirmed enterprise evidence."

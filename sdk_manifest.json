@@ -1,0 +1,14 @@
+{
+  "repository": "enterprise-sdk",
+  "version": "0.1.0",
+  "status": "draft",
+  "requires": {
+    "enterprise-constitution": ">=0.4.0",
+    "enterprise-specification": ">=0.1.0"
+  },
+  "code_classes": [
+    "FACTORY_INTERNAL",
+    "DELIVERABLE_RUNTIME_CAPABILITY"
+  ],
+  "company_specific_code_allowed": false
+}

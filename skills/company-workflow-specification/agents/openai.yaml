@@ -1,0 +1,4 @@
+interface:
+  display_name: "Company Workflow Specification"
+  short_description: "Create implementation-ready workflow specs"
+  default_prompt: "Use $company-workflow-specification to turn an approved Company World and Decision Point Registry into an implementation-ready workflow specification."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Decision Point Design"
+  short_description: "Classify workflow decisions and ownership"
+  default_prompt: "Use $decision-point-design to classify workflow decisions as deterministic, Agent-assisted, human-authority, or cross-domain."
